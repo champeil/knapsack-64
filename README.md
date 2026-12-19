@@ -1,5 +1,7 @@
 # Exact 0/1 Knapsack — 64-Instance Batch Solver
 
+![Knapsack 64](docs/intro.png)
+
 Reusable exact solver for batches of up to 64 0/1 knapsack instances
 (N ≤ 36 items each, weights/values up to 10^12), built following the
 make.fun brief "Exact 0/1 Knapsack: Fast 64-Instance Solver"
